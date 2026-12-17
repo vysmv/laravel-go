@@ -246,3 +246,13 @@ http://localhost:8000/
 Итак, первое приложение на `Laravel Go` запущено.
 
 Можем идти далее.
+
+> Дополнительно 
+> 
+> если проект клонировать то:
+- cp .env.example .env
+- laravel key:generate
+- go mod download
+- laravel migrate
+- npm install
+- laravel dev
